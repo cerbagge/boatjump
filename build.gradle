@@ -12,7 +12,7 @@ repositories {
 dependencies {
 	compileOnly "io.papermc.paper:paper-api:${project.paper_api_version}"
 	// 속도 패킷을 직접 보내기 위해 서버 내부 클래스가 필요하다. 서버를 한 번 실행하면 생성되는 파일이다.
-	compileOnly files("server/versions/26.3/paper-26.3.jar")
+	compileOnly files("server/versions/26.4/paper-26.4.jar")
 }
 
 processResources {
